@@ -25,3 +25,31 @@ Alternatively select the .venv interpreter in VS Code and launch Run DataLens vi
 - Custom chart builder and filtered CSV / quality report downloads
 
 Plotly's toolbar lets you zoom, pan, reset and download charts as PNG. Large scatter plots are sampled to 10,000 rows; previews and some charts have stated limits. The app analyzes filtered rows, including duplicate and missing counts. Date conversions are optional and invalid date values become missing. CSV schema is inferred by pandas. For very large files, available RAM is the practical limit; upload size is capped at 200 MB. Correlation does not establish causation.
+
+# studentAnalysis
+
+This repository contains a machine learning project for student analysis.
+
+## Requirements
+
+To run this project, you need to install the required packages listed in `requirements.txt`.
+
+## How to Run
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/ankursharmacse2024-droid/studentAnalysis.git
+   cd studentAnalysis
+   ```
+2. Install the dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Run the application:
+   ```bash
+   python app.py
+   ```
+
+## Dataset
+
+The dataset used in this project is `synthetic_student_support.csv`. It contains synthetic data for analysis.
